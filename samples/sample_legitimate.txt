@@ -1,0 +1,9 @@
+FROM: team@example.org
+SUBJECT: Agenda for Friday's team meeting
+
+Hello team,
+
+Attached is the agenda for Friday's meeting. Please review the project milestones and bring any questions.
+If you cannot attend, reply to this email.
+
+This is a synthetic training sample.
