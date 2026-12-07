@@ -1,0 +1,10 @@
+FROM: security@example-mail.test
+SUBJECT: URGENT: Verify your account within 24 hours
+
+Dear customer,
+
+Your account will be suspended today. Verify your password immediately to avoid permanent access loss.
+Open http://198.51.100.23/verify and confirm your account.
+You have won a reward; act now. Do not contact support.
+
+This is a synthetic training sample. The IP address is from a documentation range and must not be visited.
